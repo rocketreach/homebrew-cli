@@ -5,13 +5,13 @@
 class Rocketreach < Formula
   desc "RocketReach command-line interface"
   homepage "https://github.com/rocketreach/rocketreach-cli"
-  version "0.0.3"
+  version "0.0.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.3/rocketreach_0.0.3_darwin_amd64.tar.gz"
-      sha256 "25e94d80dbcd431cb7d6441923b7d45d5a8b071a4d7ddea9f2e658098381baa4"
+      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.4/rocketreach_0.0.4_darwin_amd64.tar.gz"
+      sha256 "f16b96773d2055936763f7fcae5997daed21d67381b2fabf147494164a57fbf6"
 
       define_method(:install) do
         bin.install "rocketreach"
@@ -19,8 +19,8 @@ class Rocketreach < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.3/rocketreach_0.0.3_darwin_arm64.tar.gz"
-      sha256 "1a131fd325c5776155ce13959f4a588248a5b20234d316e4a1f69422a13f67dd"
+      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.4/rocketreach_0.0.4_darwin_arm64.tar.gz"
+      sha256 "0190e509af73cf7690b5bb06d2180c44b8ab69254e7d2c9981d4ad3e7c3c6f5a"
 
       define_method(:install) do
         bin.install "rocketreach"
@@ -31,16 +31,16 @@ class Rocketreach < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.3/rocketreach_0.0.3_linux_amd64.tar.gz"
-      sha256 "aee0b6410ef3fd488952385f5fd6b52ca26b22870555ef8dcc5968f61558e126"
+      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.4/rocketreach_0.0.4_linux_amd64.tar.gz"
+      sha256 "bca82cade14b5ce46cd3f7eb7409e31deb02d4d4cbcfebac581bcc159b5770a7"
       define_method(:install) do
         bin.install "rocketreach"
         generate_completions_from_executable(bin/"rocketreach", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.3/rocketreach_0.0.3_linux_arm64.tar.gz"
-      sha256 "fce21d50d83eb10cd0a7c54c27d96a98c641ebaf7dd134c28085f1e5c89b7923"
+      url "https://github.com/rocketreach/rocketreach-cli/releases/download/v0.0.4/rocketreach_0.0.4_linux_arm64.tar.gz"
+      sha256 "962cc938406d97cfad1b59dce71808f3572d2ea1145b272d514e479bb24e8e23"
       define_method(:install) do
         bin.install "rocketreach"
         generate_completions_from_executable(bin/"rocketreach", "completion")
